@@ -1,0 +1,6 @@
+{
+  "name": "NoteScholar",
+  "description": "AI-powered student learning workspace that turns uploaded PDFs and typed notes into grounded summaries, quizzes, page-cited chat, spaced-repetition flashcards, study groups, and spoken explanation feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
